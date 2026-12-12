@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+*.json
+contratacion_antioquia.csv
